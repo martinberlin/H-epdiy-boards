@@ -37304,6 +37304,18 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "1"
+		(at 61.776 131.601 0)
+		(layer "F.SilkS")
+		(uuid "04713ea6-1031-4086-b09c-e4aedb47cd09")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+			)
+			(justify right)
+		)
+	)
 	(gr_text "40pin, 16bit EPD 10.3{dblquote}"
 		(at 78.848 121.809 0)
 		(layer "F.SilkS")
@@ -37320,6 +37332,18 @@
 		(at 81.519 103.783 0)
 		(layer "F.SilkS")
 		(uuid "c34d1bed-f89c-4801-8d2a-8ff2bc068b80")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "40"
+		(at 81.94 131.601 0)
+		(layer "F.SilkS")
+		(uuid "9fe81fc5-ed12-4b38-a2b2-e83bc3c56fec")
 		(effects
 			(font
 				(size 1 1)
